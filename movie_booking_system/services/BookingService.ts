@@ -32,7 +32,24 @@ export class BookingService {
   // TODO(Rahul): create a PENDING booking and hold the seats atomically for HOLD_MINUTES.
   // Throw if the hold fails. Save the booking, notify "HELD", and return it.
   holdSeats(userId: string, showId: string, seatIds: string[]): Booking {
-    throw new Error("TODO");
+    const now = this.clock.now();
+    const showSeats = this.seatRepo.forShow(showId).filter((s) => seatIds.includes(s.seatId));
+    const totalCost = showSeats.reduce((sum, s) => sum + s.price, 0);
+    const allSeatsAvailable = showSeats.every((s) => s.isFreeAt(now));
+    if (!allSeatsAvailable) throw new Error("Some seats are not available");
+    const booking = new Booking(
+      this.idGen(),
+      userId,
+      showId,
+      seatIds,
+      totalCost,
+      now,
+      new Date(now.getTime() + HOLD_MINUTES * 60000)
+    );
+
+    this.bookingRepo.save(booking);
+    return booking
+
   }
 
   // TODO(Rahul): pick seats with the strategy, then reuse holdSeats.
