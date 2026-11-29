@@ -8,12 +8,12 @@ export class CancelledState implements BookingState {
   // TODO(Rahul): decide which of these are legal from CANCELLED.
   // Legal → booking.setState(new XState()). Illegal → throw new InvalidTransitionError(this.status, "confirm").
   confirm(booking: Booking): void {
-    throw new Error("TODO");
+    throw new InvalidTransitionError(this.status, "cancel");
   }
   cancel(booking: Booking): void {
-    throw new Error("TODO");
+    throw new InvalidTransitionError(this.status, "cancel");
   }
   expire(booking: Booking): void {
-    throw new Error("TODO");
+    throw new InvalidTransitionError(this.status, "cancel");
   }
 }

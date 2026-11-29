@@ -1,6 +1,7 @@
 import { BookingStatus } from "../BookingStatus";
 import { BookingState, InvalidTransitionError } from "./BookingState";
 import type { Booking } from "../Booking";
+import { CancelledState } from "./CancelledState";
 
 export class ConfirmedState implements BookingState {
   readonly status = BookingStatus.CONFIRMED;
@@ -8,12 +9,14 @@ export class ConfirmedState implements BookingState {
   // TODO(Rahul): decide which of these are legal from CONFIRMED.
   // Legal → booking.setState(new XState()). Illegal → throw new InvalidTransitionError(this.status, "confirm").
   confirm(booking: Booking): void {
-    throw new Error("TODO");
+    if (booking.status == BookingStatus.CONFIRMED) 
+      throw new InvalidTransitionError(this.status, "confirm");
   }
   cancel(booking: Booking): void {
-    throw new Error("TODO");
+      const cancelledState = new CancelledState()
+      booking.setState(cancelledState);
   }
   expire(booking: Booking): void {
-    throw new Error("TODO");
+    throw new InvalidTransitionError(this.status, "expire");
   }
 }

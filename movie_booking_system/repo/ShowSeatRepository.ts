@@ -27,13 +27,32 @@ export class ShowSeatRepository {
   // TODO(Rahul): all-or-nothing hold. Return true only if every seat was free and is now HELD by bookingId.
   // If any seat is missing or not free → leave ALL seats untouched (the "rollback") and return false.
   holdSeats(showId: string, seatIds: string[], bookingId: string, now: Date, expiresAt: Date): boolean {
-    throw new Error("TODO");
+    const showSeats = this.forShow(showId).filter((s) => seatIds.includes(s.seatId));
+        const totalCost = showSeats.reduce((sum, s) => sum + s.price, 0);
+        const allSeatsAvailable = showSeats.every((s) => s.isFreeAt(now));
+        if (!allSeatsAvailable) return false
+        for (const s of showSeats) {
+          s.status = ShowSeatStatus.HELD
+          s.heldBy = bookingId
+          s.holdExpiresAt = expiresAt;
+        }
+    
+        showSeats.map((s) => this.add(s));
+        return true
   }
 
   // TODO(Rahul): HELD by bookingId and hold not expired → BOOKED. Same all-or-nothing rule.
   // SQL: UPDATE ... SET status='BOOKED' WHERE held_by=:bookingId AND hold_expires_at > :now
   bookHeldSeats(showId: string, seatIds: string[], bookingId: string, now: Date): boolean {
-    throw new Error("TODO");
+    // * MISSED: the all-or-nothing rule: it books seats even if some are not held by this bookingId or hold expired.
+    const seats = seatIds.map((id) => this.get(showId, id));
+    if (seats.some((s) => !s || s.heldBy !== bookingId || s.holdExpiresAt! <= now)) {
+      return false;
+    }
+    for (const s of seats) {
+      if (s) s.status = ShowSeatStatus.BOOKED;
+    }
+    return true;
   }
 
   // Put seats back to AVAILABLE. Only touches seats owned by this bookingId.
