@@ -118,3 +118,54 @@
 
 
 
+
+---
+
+# Learnings (after building it)
+
+## Who owns what
+| Class | Responsibility |
+|---|---|
+| `BookingService` | Orchestrator only: load, check ownership, call repo, transition state, save, notify. No business rules of its own. |
+| `Booking` | Booking invariants + delegates actions to its current `BookingState`. |
+| `BookingState` (Pending/Confirmed/Cancelled/Expired) | Which transitions are legal from this state. Each state sets the next one. |
+| `ShowSeat` | Per-show seat: `showId+seatId` key, price snapshot, `status/heldBy/holdExpiresAt`, `isFreeAt(now)`. |
+| `ShowSeatRepository` | Seat locking lives here: atomic all-or-nothing `holdSeats`, `bookHeldSeats`, `release`. (Could be pulled out into a `SeatLockService`; say which you built.) |
+| `BookingRepository` | Persist bookings. |
+| `SeatSelectionStrategy` / `BestAvailableStrategy` | How to pick seats. Find contiguous windows first, score them second. |
+| `BookingObserver` | Notifications on HELD / CONFIRMED / CANCELLED / EXPIRED. |
+| `Clock` | Injected time; `FakeClock` in tests. |
+
+## Booking invariants
+- `seatIds` and `amount` are fixed at hold time (price is snapshotted).
+- `holdExpiresAt = createdAt + 5 min`.
+- Legal transitions only: PENDING → CONFIRMED | EXPIRED, CONFIRMED → CANCELLED. EXPIRED and CANCELLED are terminal.
+- CONFIRMED ⇒ every seat is BOOKED with `heldBy = this booking`.
+- Only the owner can confirm/cancel.
+
+## Patterns
+- **State**: `Booking` *holds* a `state` field and delegates `confirm/cancel/expire` to it (composition, not implementation). The **states themselves** trigger the transitions. A new state means a new class, and `Booking` doesn't change.
+- **Strategy**: the caller *holds/receives* a strategy and calls `strategy.select()`. The **client chooses** the algorithm, and it never swaps itself. (Here it's passed per call; `setStrategy()` is also fine.)
+- **State vs Strategy**: same shape in code. The difference is who changes it: the state objects (State) or the client (Strategy).
+- **Observer**: the service keeps a list of `BookingObserver`s and calls `onBookingEvent` *after* the state change and save succeed.
+- **Singleton**: deliberately not used. `buildSystem()` creates one instance of each service, repo and clock, and injects them (DI). A static singleton would break test isolation and `FakeClock`.
+
+## Concurrency (what interviewers dig into)
+- Hold = one conditional update, all-or-nothing:
+  `UPDATE show_seats SET status='HELD', held_by=:bookingId, hold_expires_at=:exp WHERE show_id=:s AND seat_id IN (:ids) AND (status='AVAILABLE' OR (status='HELD' AND hold_expires_at <= :now))` → if rowcount ≠ ids.length, ROLLBACK.
+- **Lazy expiry**: no cron needed for correctness. An expired HELD seat simply counts as free.
+- `confirm` re-checks at write time: `... WHERE held_by=:bookingId AND status='HELD' AND hold_expires_at > :now`.
+- `heldBy` stores the **bookingId**, not the userId, so release/book only touch this booking's seats.
+- Time always comes from the injected `Clock`, never `new Date()`.
+
+## Order of operations in a service method
+1. Load the booking, throw if not found.  2. Check ownership.  3. Check expiry → `expire()` + release + save + notify, then throw.
+4. Conditional update in the repo.  5. State transition.  6. Save.  7. Notify last.
+
+## Bugs I hit (and should watch for)
+- Used `new Date()` inside a state instead of the injected clock, so tests saw every hold as expired.
+- Stored `userId` in `heldBy`, so `release`/`bookHeldSeats` never matched.
+- Re-called `holdSeats` inside `confirm` on seats that were already HELD.
+- An inverted if/else released seats on the happy path.
+- Called `booking.cancel()` from PENDING (illegal), and it threw before `expire()` ran.
+- Sorted seats by distance from the centre and then checked adjacency, but the sort had already destroyed column order.
