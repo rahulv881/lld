@@ -1,0 +1,201 @@
+{"ts": "2026-12-01T10:00:04.544Z", "level": "INFO", "service": "auth", "msg": "POST /api/cart 201", "user": "u0"}
+{"ts": "2026-12-01T10:00:06.548Z", "level": "INFO", "service": "auth", "msg": "Cache miss key=item:390", "user": "u1"}
+{"ts": "2026-12-01T10:00:10.697Z", "level": "ERROR", "service": "auth", "msg": "Upstream 503 from inventory-svc", "user": "u2"}
+{"ts": "2026-12-01T10:00:12.620Z", "level": "WARN", "service": "auth", "msg": "User u901 logged in", "user": "u3"}
+{"ts": "2026-12-01T10:00:13.646Z", "level": "DEBUG", "service": "auth", "msg": "User u906 logged in", "user": "u4"}
+{"ts": "2026-12-01T10:00:17.193Z", "level": "WARN", "service": "auth", "msg": "GET /api/items/481 200", "user": "u5"}
+{"ts": "2026-12-01T10:00:21.013Z", "level": "INFO", "service": "auth", "msg": "Cache miss key=item:354", "user": "u6"}
+{"ts": "2026-12-01T10:00:24.694Z", "level": "INFO", "service": "auth", "msg": "User u831 logged in", "user": "u7"}
+{"ts": "2026-12-01T10:00:24.938Z", "level": "WARN", "service": "auth", "msg": "User u404 logged in", "user": "u8"}
+{"ts": "2026-12-01T10:00:25.997Z", "level": "WARN", "service": "auth", "msg": "Cache miss key=item:856", "user": "u9"}
+{"ts": "2026-12-01T10:00:27.768Z", "level": "WARN", "service": "auth", "msg": "User u722 logged in", "user": "u10"}
+{"ts": "2026-12-01T10:00:29.476Z", "level": "INFO", "service": "auth", "msg": "Cache miss key=item:665", "user": "u11"}
+{"ts": "2026-12-01T10:00:30.914Z", "level": "ERROR", "service": "auth", "msg": "DB timeout after 616ms query=get_user", "user": "u12"}
+{"ts": "2026-12-01T10:00:35.837Z", "level": "DEBUG", "service": "auth", "msg": "User u919 logged in", "user": "u13"}
+{"ts": "2026-12-01T10:00:40.815Z", "level": "INFO", "service": "auth", "msg": "POST /api/cart 201", "user": "u14"}
+{"ts": "2026-12-01T10:00:43.146Z", "level": "DEBUG", "service": "auth", "msg": "GET /api/items/818 200", "user": "u15"}
+{"ts": "2026-12-01T10:00:44.664Z", "level": "DEBUG", "service": "auth", "msg": "User u5 logged in", "user": "u16"}
+{"ts": "2026-12-01T10:00:46.647Z", "level": "INFO", "service": "auth", "msg": "Cache miss key=item:923", "user": "u17"}
+{"ts": "2026-12-01T10:00:48.683Z", "level": "DEBUG", "service": "auth", "msg": "GET /api/items/117 200", "user": "u18"}
+{"ts": "2026-12-01T10:00:49.507Z", "level": "INFO", "service": "auth", "msg": "User u482 logged in", "user": "u19"}
+{"ts": "2026-12-01T10:00:50.207Z", "level": "INFO", "service": "auth", "msg": "Cache miss key=item:328", "user": "u20"}
+{"ts": "2026-12-01T10:00:53.726Z", "level": "WARN", "service": "auth", "msg": "POST /api/cart 201", "user": "u21"}
+{"ts": "2026-12-01T10:00:56.554Z", "level": "DEBUG", "service": "auth", "msg": "GET /api/items/271 200", "user": "u22"}
+{"ts": "2026-12-01T10:00:58.829Z", "level": "DEBUG", "service": "auth", "msg": "GET /api/items/640 200", "user": "u23"}
+{"ts": "2026-12-01T10:01:01.083Z", "level": "INFO", "service": "auth", "msg": "Cache miss key=item:350", "user": "u24"}
+{"ts": "2026-12-01T10:01:05.211Z", "level": "INFO", "service": "auth", "msg": "User u620 logged in", "user": "u25"}
+{"ts": "2026-12-01T10:01:09.901Z", "level": "ERROR", "service": "auth", "msg": "DB timeout after 770ms query=get_user", "user": "u26"}
+{"ts": "2026-12-01T10:01:13.464Z", "level": "INFO", "service": "auth", "msg": "Cache miss key=item:735", "user": "u27"}
+{"ts": "2026-12-01T10:01:15.443Z", "level": "INFO", "service": "auth", "msg": "GET /api/items/822 200", "user": "u28"}
+{"ts": "2026-12-01T10:01:16.314Z", "level": "DEBUG", "service": "auth", "msg": "User u196 logged in", "user": "u29"}
+{"ts": "2026-12-01T10:01:20.118Z", "level": "ERROR", "service": "auth", "msg": "NullPointer in CartController line 811", "user": "u30"}
+{"ts": "2026-12-01T10:01:22.112Z", "level": "INFO", "service": "auth", "msg": "GET /api/items/845 200", "user": "u31"}
+{"ts": "2026-12-01T10:01:26.077Z", "level": "INFO", "service": "auth", "msg": "POST /api/cart 201", "user": "u32"}
+{"ts": "2026-12-01T10:01:27.755Z", "level": "INFO", "service": "auth", "msg": "User u111 logged in", "user": "u33"}
+{"ts": "2026-12-01T10:01:31.601Z", "level": "INFO", "service": "auth", "msg": "Cache miss key=item:514", "user": "u34"}
+{"ts": "2026-12-01T10:01:35.975Z", "level": "INFO", "service": "auth", "msg": "Cache miss key=item:742", "user": "u35"}
+{"ts": "2026-12-01T10:01:36.328Z", "level": "INFO", "service": "auth", "msg": "GET /api/items/227 200", "user": "u36"}
+{"ts": "2026-12-01T10:01:38.810Z", "level": "INFO", "service": "auth", "msg": "POST /api/cart 201", "user": "u37"}
+{"ts": "2026-12-01T10:01:40.416Z", "level": "INFO", "service": "auth", "msg": "Cache miss key=item:679", "user": "u38"}
+{"ts": "2026-12-01T10:01:42.652Z", "level": "INFO", "service": "auth", "msg": "User u64 logged in", "user": "u39"}
+{"ts": "2026-12-01T10:01:46.544Z", "level": "ERROR", "service": "auth", "msg": "Upstream 503 from inventory-svc", "user": "u40"}
+{"ts": "2026-12-01T10:01:49.180Z", "level": "INFO", "service": "auth", "msg": "Cache miss key=item:536", "user": "u41"}
+{"ts": "2026-12-01T10:01:51.789Z", "level": "DEBUG", "service": "auth", "msg": "Cache miss key=item:92", "user": "u42"}
+{"ts": "2026-12-01T10:01:52.291Z", "level": "INFO", "service": "auth", "msg": "User u155 logged in", "user": "u43"}
+{"ts": "2026-12-01T10:01:54.399Z", "level": "INFO", "service": "auth", "msg": "GET /api/items/203 200", "user": "u44"}
+{"ts": "2026-12-01T10:01:55.478Z", "level": "ERROR", "service": "auth", "msg": "Upstream 503 from inventory-svc", "user": "u45"}
+{"ts": "2026-12-01T10:01:59.481Z", "level": "INFO", "service": "auth", "msg": "Cache miss key=item:795", "user": "u46"}
+{"ts": "2026-12-01T10:02:00.451Z", "level": "WARN", "service": "auth", "msg": "GET /api/items/639 200", "user": "u47"}
+{"ts": "2026-12-01T10:02:04.133Z", "level": "INFO", "service": "auth", "msg": "GET /api/items/259 200", "user": "u48"}
+{"ts": "2026-12-01T10:02:08.440Z", "level": "INFO", "service": "auth", "msg": "POST /api/cart 201", "user": "u49"}
+{"ts": "2026-12-01T10:02:12.446Z", "level": "WARN", "service": "auth", "msg": "POST /api/cart 201", "user": "u50"}
+{"ts": "2026-12-01T10:02:15.590Z", "level": "INFO", "service": "auth", "msg": "POST /api/cart 201", "user": "u51"}
+{"ts": "2026-12-01T10:02:18.267Z", "level": "INFO", "service": "auth", "msg": "GET /api/items/108 200", "user": "u52"}
+{"ts": "2026-12-01T10:02:22.100Z", "level": "DEBUG", "service": "auth", "msg": "Cache miss key=item:137", "user": "u53"}
+{"ts": "2026-12-01T10:02:26.767Z", "level": "INFO", "service": "auth", "msg": "GET /api/items/478 200", "user": "u54"}
+{"ts": "2026-12-01T10:02:27.154Z", "level": "INFO", "service": "auth", "msg": "GET /api/items/873 200", "user": "u55"}
+{"ts": "2026-12-01T10:02:30.045Z", "level": "INFO", "service": "auth", "msg": "GET /api/items/149 200", "user": "u56"}
+{"ts": "2026-12-01T10:02:30.915Z", "level": "WARN", "service": "auth", "msg": "GET /api/items/33 200", "user": "u57"}
+{"ts": "2026-12-01T10:02:32.121Z", "level": "INFO", "service": "auth", "msg": "GET /api/items/717 200", "user": "u58"}
+{"ts": "2026-12-01T10:02:34.809Z", "level": "INFO", "service": "auth", "msg": "POST /api/cart 201", "user": "u59"}
+{"ts": "2026-12-01T10:02:36.331Z", "level": "INFO", "service": "auth", "msg": "POST /api/cart 201", "user": "u60"}
+{"ts": "2026-12-01T10:02:39.400Z", "level": "DEBUG", "service": "auth", "msg": "User u470 logged in", "user": "u61"}
+{"ts": "2026-12-01T10:02:44.021Z", "level": "DEBUG", "service": "auth", "msg": "GET /api/items/266 200", "user": "u62"}
+{"ts": "2026-12-01T10:02:47.288Z", "level": "INFO", "service": "auth", "msg": "User u980 logged in", "user": "u63"}
+{"ts": "2026-12-01T10:02:49.753Z", "level": "ERROR", "service": "auth", "msg": "NullPointer in CartController line 403", "user": "u64"}
+{"ts": "2026-12-01T10:02:51.506Z", "level": "WARN", "service": "auth", "msg": "User u767 logged in", "user": "u65"}
+{"ts": "2026-12-01T10:02:55.628Z", "level": "DEBUG", "service": "auth", "msg": "Cache miss key=item:822", "user": "u66"}
+{"ts": "2026-12-01T10:02:55.954Z", "level": "INFO", "service": "auth", "msg": "POST /api/cart 201", "user": "u67"}
+{"ts": "2026-12-01T10:02:57.270Z", "level": "ERROR", "service": "auth", "msg": "Upstream 503 from inventory-svc", "user": "u68"}
+{"ts": "2026-12-01T10:03:00.168Z", "level": "WARN", "service": "auth", "msg": "User u676 logged in", "user": "u69"}
+{"ts": "2026-12-01T10:03:00.729Z", "level": "ERROR", "service": "auth", "msg": "DB timeout after 884ms query=get_user", "user": "u70"}
+{"ts": "2026-12-01T10:03:05.538Z", "level": "INFO", "service": "auth", "msg": "GET /api/items/807 200", "user": "u71"}
+{"ts": "2026-12-01T10:03:07.721Z", "level": "INFO", "service": "auth", "msg": "GET /api/items/921 200", "user": "u72"}
+{"ts": "2026-12-01T10:03:10.500Z", "level": "INFO", "service": "auth", "msg": "Cache miss key=item:839", "user": "u73"}
+{"ts": "2026-12-01T10:03:12.778Z", "level": "INFO", "service": "auth", "msg": "Cache miss key=item:384", "user": "u74"}
+{"ts": "2026-12-01T10:03:15.768Z", "level": "INFO", "service": "auth", "msg": "POST /api/cart 201", "user": "u75"}
+{"ts": "2026-12-01T10:03:17.728Z", "level": "DEBUG", "service": "auth", "msg": "POST /api/cart 201", "user": "u76"}
+{"ts": "2026-12-01T10:03:22.472Z", "level": "ERROR", "service": "auth", "msg": "Charge failed req=eb69d4dd code=837", "user": "u77"}
+{"ts": "2026-12-01T10:03:22.999Z", "level": "WARN", "service": "auth", "msg": "User u773 logged in", "user": "u78"}
+{"ts": "2026-12-01T10:03:25.612Z", "level": "INFO", "service": "auth", "msg": "Cache miss key=item:390", "user": "u79"}
+{"ts": "2026-12-01T10:03:28.227Z", "level": "INFO", "service": "auth", "msg": "User u553 logged in", "user": "u80"}
+{"ts": "2026-12-01T10:03:31.082Z", "level": "WARN", "service": "auth", "msg": "GET /api/items/354 200", "user": "u81"}
+{"ts": "2026-12-01T10:03:32.596Z", "level": "ERROR", "service": "auth", "msg": "Upstream 503 from inventory-svc", "user": "u82"}
+{"ts": "2026-12-01T10:03:33.835Z", "level": "ERROR", "service": "auth", "msg": "DB timeout after 813ms query=get_user", "user": "u83"}
+{"ts": "2026-12-01T10:03:38.422Z", "level": "INFO", "service": "auth", "msg": "Cache miss key=item:482", "user": "u84"}
+{"ts": "2026-12-01T10:03:42.304Z", "level": "ERROR", "service": "auth", "msg": "Charge failed req=5727037e code=747", "user": "u85"}
+{"ts": "2026-12-01T10:03:45.360Z", "level": "INFO", "service": "auth", "msg": "GET /api/items/103 200", "user": "u86"}
+{"ts": "2026-12-01T10:03:48.139Z", "level": "DEBUG", "service": "auth", "msg": "GET /api/items/233 200", "user": "u87"}
+{"ts": "2026-12-01T10:03:48.817Z", "level": "INFO", "service": "auth", "msg": "GET /api/items/510 200", "user": "u88"}
+{"ts": "2026-12-01T10:03:49.347Z", "level": "INFO", "service": "auth", "msg": "POST /api/cart 201", "user": "u89"}
+{"ts": "2026-12-01T10:03:51.995Z", "level": "ERROR", "service": "auth", "msg": "NullPointer in CartController line 977", "user": "u90"}
+{"ts": "2026-12-01T10:03:54.633Z", "level": "WARN", "service": "auth", "msg": "POST /api/cart 201", "user": "u91"}
+{"ts": "2026-12-01T10:03:57.558Z", "level": "WARN", "service": "auth", "msg": "Cache miss key=item:757", "user": "u92"}
+{"ts": "2026-12-01T10:04:00.543Z", "level": "INFO", "service": "auth", "msg": "GET /api/items/615 200", "user": "u93"}
+{"ts": "2026-12-01T10:04:04.890Z", "level": "DEBUG", "service": "auth", "msg": "POST /api/cart 201", "user": "u94"}
+{"ts": "2026-12-01T10:04:05.086Z", "level": "WARN", "service": "auth", "msg": "User u213 logged in", "user": "u95"}
+{"ts": "2026-12-01T10:04:08.154Z", "level": "INFO", "service": "auth", "msg": "Cache miss key=item:950", "user": "u96"}
+{"ts": "2026-12-01T10:04:09.276Z", "level": "WARN", "service": "auth", "msg": "GET /api/items/473 200", "user": "u97"}
+{"ts": "2026-12-01T10:04:14.039Z", "level": "INFO", "service": "auth", "msg": "GET /api/items/735 200", "user": "u98"}
+{"ts": "2026-12-01T10:04:17.655Z", "level": "DEBUG", "service": "auth", "msg": "User u537 logged in", "user": "u99"}
+{"ts": "2026-12-01T10:04:21.975Z", "level": "ERROR", "service": "auth", "msg": "Upstream 503 from inventory-svc", "user": "u100"}
+{"ts": "2026-12-01T10:04:22.548Z", "level": "INFO", "service": "auth", "msg": "Cache miss key=item:905", "user": "u101"}
+{"ts": "2026-12-01T10:04:26.198Z", "level": "INFO", "service": "auth", "msg": "POST /api/cart 201", "user": "u102"}
+{"ts": "2026-12-01T10:04:26.928Z", "level": "INFO", "service": "auth", "msg": "User u336 logged in", "user": "u103"}
+{"ts": "2026-12-01T10:04:29.723Z", "level": "INFO", "service": "auth", "msg": "User u504 logged in", "user": "u104"}
+{"ts": "2026-12-01T10:04:33.921Z", "level": "DEBUG", "service": "auth", "msg": "User u620 logged in", "user": "u105"}
+{"ts": "2026-12-01T10:04:37.117Z", "level": "ERROR", "service": "auth", "msg": "Charge failed req=047e017e code=188", "user": "u106"}
+{"ts": "2026-12-01T10:04:41.733Z", "level": "ERROR", "service": "auth", "msg": "DB timeout after 890ms query=get_user", "user": "u107"}
+{"ts": "2026-12-01T10:04:44.796Z", "level": "DEBUG", "service": "auth", "msg": "GET /api/items/213 200", "user": "u108"}
+{"ts": "2026-12-01T10:04:45.087Z", "level": "INFO", "service": "auth", "msg": "User u524 logged in", "user": "u109"}
+{"ts": "2026-12-01T10:04:46.452Z", "level": "INFO", "service": "auth", "msg": "User u148 logged in", "user": "u110"}
+{"ts": "2026-12-01T10:04:50.142Z", "level": "ERROR", "service": "auth", "msg": "DB timeout after 435ms query=get_user", "user": "u111"}
+{"ts": "2026-12-01T10:04:52.364Z", "level": "INFO", "service": "auth", "msg": "Cache miss key=item:240", "user": "u112"}
+{"ts": "2026-12-01T10:04:54.237Z", "level": "INFO", "service": "auth", "msg": "POST /api/cart 201", "user": "u113"}
+{"ts": "2026-12-01T10:04:54.383Z", "level": "ERROR", "service": "auth", "msg": "Upstream 503 from inventory-svc", "user": "u114"}
+{"ts": "2026-12-01T10:04:55.838Z", "level": "WARN", "service": "auth", "msg": "User u552 logged in", "user": "u115"}
+{"ts": "2026-12-01T10:04:57.839Z", "level": "INFO", "service": "auth", "msg": "User u238 logged in", "user": "u116"}
+{"ts": "2026-12-01T10:04:59.371Z", "level": "ERROR", "service": "auth", "msg": "Charge failed req=b8b66d0c code=600", "user": "u117"}
+{"ts": "2026-12-01T10:05:00.370Z", "level": "WARN", "service": "auth", "msg": "POST /api/cart 201", "user": "u118"}
+{"ts": "2026-12-01T10:05:02.238Z", "level": "INFO", "service": "auth", "msg": "POST /api/cart 201", "user": "u119"}
+{"ts": "2026-12-01T10:05:02.768Z", "level": "INFO", "service": "auth", "msg": "GET /api/items/454 200", "user": "u120"}
+{"ts": "2026-12-01T10:05:03.575Z", "level": "ERROR", "service": "auth", "msg": "DB timeout after 920ms query=get_user", "user": "u121"}
+{"ts": "2026-12-01T10:05:08.256Z", "level": "WARN", "service": "auth", "msg": "POST /api/cart 201", "user": "u122"}
+{"ts": "2026-12-01T10:05:12.124Z", "level": "INFO", "service": "auth", "msg": "User u557 logged in", "user": "u123"}
+{"ts": "2026-12-01T10:05:15.568Z", "level": "ERROR", "service": "auth", "msg": "Charge failed req=3a490c26 code=204", "user": "u124"}
+{"ts": "2026-12-01T10:05:16.988Z", "level": "ERROR", "service": "auth", "msg": "NullPointer in CartController line 366", "user": "u125"}
+{"ts": "2026-12-01T10:05:20.659Z", "level": "INFO", "service": "auth", "msg": "Cache miss key=item:166", "user": "u126"}
+{"ts": "2026-12-01T10:05:22.549Z", "level": "INFO", "service": "auth", "msg": "GET /api/items/146 200", "user": "u127"}
+{"ts": "2026-12-01T10:05:27.480Z", "level": "INFO", "service": "auth", "msg": "GET /api/items/517 200", "user": "u128"}
+{"ts": "2026-12-01T10:05:29.084Z", "level": "INFO", "service": "auth", "msg": "POST /api/cart 201", "user": "u129"}
+{"ts": "2026-12-01T10:05:34.034Z", "level": "INFO", "service": "auth", "msg": "POST /api/cart 201", "user": "u130"}
+{"ts": "2026-12-01T10:05:37.995Z", "level": "INFO", "service": "auth", "msg": "User u484 logged in", "user": "u131"}
+{"ts": "2026-12-01T10:05:42.264Z", "level": "INFO", "service": "auth", "msg": "User u239 logged in", "user": "u132"}
+{"ts": "2026-12-01T10:05:45.245Z", "level": "WARN", "service": "auth", "msg": "POST /api/cart 201", "user": "u133"}
+{"ts": "2026-12-01T10:05:48.649Z", "level": "DEBUG", "service": "auth", "msg": "Cache miss key=item:752", "user": "u134"}
+{"ts": "2026-12-01T10:05:51.498Z", "level": "INFO", "service": "auth", "msg": "POST /api/cart 201", "user": "u135"}
+{"ts": "2026-12-01T10:05:55.409Z", "level": "ERROR", "service": "auth", "msg": "DB timeout after 43ms query=get_user", "user": "u136"}
+{"ts": "2026-12-01T10:05:59.414Z", "level": "INFO", "service": "auth", "msg": "POST /api/cart 201", "user": "u137"}
+{"ts": "2026-12-01T10:06:01.957Z", "level": "INFO", "service": "auth", "msg": "GET /api/items/973 200", "user": "u138"}
+{"ts": "2026-12-01T10:06:03.247Z", "level": "WARN", "service": "auth", "msg": "Cache miss key=item:695", "user": "u139"}
+{"ts": "2026-12-01T10:06:06.613Z", "level": "ERROR", "service": "auth", "msg": "Upstream 503 from inventory-svc", "user": "u140"}
+{"ts": "2026-12-01T10:06:08.512Z", "level": "INFO", "service": "auth", "msg": "User u563 logged in", "user": "u141"}
+{"ts": "2026-12-01T10:06:11.909Z", "level": "WARN", "service": "auth", "msg": "User u293 logged in", "user": "u142"}
+{"ts": "2026-12-01T10:06:13.122Z", "level": "ERROR", "service": "auth", "msg": "DB timeout after 632ms query=get_user", "user": "u143"}
+{"ts": "2026-12-01T10:06:17.151Z", "level": "INFO", "service": "auth", "msg": "POST /api/cart 201", "user": "u144"}
+{"ts": "2026-12-01T10:06:21.522Z", "level": "DEBUG", "service": "auth", "msg": "Cache miss key=item:563", "user": "u145"}
+{"ts": "2026-12-01T10:06:24.285Z", "level": "WARN", "service": "auth", "msg": "POST /api/cart 201", "user": "u146"}
+{"ts": "2026-12-01T10:06:26.470Z", "level": "INFO", "service": "auth", "msg": "Cache miss key=item:18", "user": "u147"}
+{"ts": "2026-12-01T10:06:29.746Z", "level": "DEBUG", "service": "auth", "msg": "Cache miss key=item:830", "user": "u148"}
+{"ts": "2026-12-01T10:06:34.261Z", "level": "DEBUG", "service": "auth", "msg": "Cache miss key=item:913", "user": "u149"}
+{"ts": "2026-12-01T10:06:36.719Z", "level": "ERROR", "service": "auth", "msg": "NullPointer in CartController line 165", "user": "u150"}
+{"ts": "2026-12-01T10:06:39.909Z", "level": "DEBUG", "service": "auth", "msg": "GET /api/items/198 200", "user": "u151"}
+{"ts": "2026-12-01T10:06:40.496Z", "level": "WARN", "service": "auth", "msg": "User u151 logged in", "user": "u152"}
+{"ts": "2026-12-01T10:06:42.463Z", "level": "INFO", "service": "auth", "msg": "GET /api/items/448 200", "user": "u153"}
+{"ts": "2026-12-01T10:06:43.562Z", "level": "WARN", "service": "auth", "msg": "GET /api/items/970 200", "user": "u154"}
+{"ts": "2026-12-01T10:06:48.174Z", "level": "INFO", "service": "auth", "msg": "GET /api/items/792 200", "user": "u155"}
+{"ts": "2026-12-01T10:06:49.491Z", "level": "INFO", "service": "auth", "msg": "User u41 logged in", "user": "u156"}
+{"ts": "2026-12-01T10:06:53.661Z", "level": "ERROR", "service": "auth", "msg": "NullPointer in CartController line 433", "user": "u157"}
+{"ts": "2026-12-01T10:06:55.231Z", "level": "INFO", "service": "auth", "msg": "User u309 logged in", "user": "u158"}
+{"ts": "2026-12-01T10:06:56.019Z", "level": "DEBUG", "service": "auth", "msg": "User u128 logged in", "user": "u159"}
+{"ts": "2026-12-01T10:06:56.297Z", "level": "INFO", "service": "auth", "msg": "User u116 logged in", "user": "u160"}
+{"ts": "2026-12-01T10:06:57.724Z", "level": "DEBUG", "service": "auth", "msg": "User u203 logged in", "user": "u161"}
+{"ts": "2026-12-01T10:07:00.756Z", "level": "WARN", "service": "auth", "msg": "User u370 logged in", "user": "u162"}
+{"ts": "2026-12-01T10:07:04.415Z", "level": "INFO", "service": "auth", "msg": "POST /api/cart 201", "user": "u163"}
+{"ts": "2026-12-01T10:07:08.169Z", "level": "INFO", "service": "auth", "msg": "POST /api/cart 201", "user": "u164"}
+{"ts": "2026-12-01T10:07:09.703Z", "level": "INFO", "service": "auth", "msg": "User u915 logged in", "user": "u165"}
+{"ts": "2026-12-01T10:07:12.678Z", "level": "WARN", "service": "auth", "msg": "GET /api/items/457 200", "user": "u166"}
+{"ts": "2026-12-01T10:07:13.052Z", "level": "ERROR", "service": "auth", "msg": "NullPointer in CartController line 561", "user": "u167"}
+{"ts": "2026-12-01T10:07:17.868Z", "level": "DEBUG", "service": "auth", "msg": "POST /api/cart 201", "user": "u168"}
+{"ts": "2026-12-01T10:07:18.156Z", "level": "INFO", "service": "auth", "msg": "Cache miss key=item:677", "user": "u169"}
+{"ts": "2026-12-01T10:07:22.445Z", "level": "INFO", "service": "auth", "msg": "GET /api/items/937 200", "user": "u170"}
+{"ts": "2026-12-01T10:07:27.139Z", "level": "INFO", "service": "auth", "msg": "User u509 logged in", "user": "u171"}
+{"ts": "2026-12-01T10:07:30.379Z", "level": "INFO", "service": "auth", "msg": "GET /api/items/513 200", "user": "u172"}
+{"ts": "2026-12-01T10:07:34.696Z", "level": "DEBUG", "service": "auth", "msg": "Cache miss key=item:425", "user": "u173"}
+{"ts": "2026-12-01T10:07:36.344Z", "level": "INFO", "service": "auth", "msg": "POST /api/cart 201", "user": "u174"}
+{"ts": "2026-12-01T10:07:39.792Z", "level": "INFO", "service": "auth", "msg": "POST /api/cart 201", "user": "u175"}
+{"ts": "2026-12-01T10:07:41.213Z", "level": "INFO", "service": "auth", "msg": "POST /api/cart 201", "user": "u176"}
+{"ts": "2026-12-01T10:07:43.041Z", "level": "ERROR", "service": "auth", "msg": "DB timeout after 594ms query=get_user", "user": "u177"}
+{"ts": "2026-12-01T10:07:45.814Z", "level": "INFO", "service": "auth", "msg": "Cache miss key=item:821", "user": "u178"}
+{"ts": "2026-12-01T10:07:48.673Z", "level": "INFO", "service": "auth", "msg": "POST /api/cart 201", "user": "u179"}
+{"ts": "2026-12-01T10:07:49.452Z", "level": "INFO", "service": "auth", "msg": "GET /api/items/153 200", "user": "u180"}
+{"ts": "2026-12-01T10:07:50.228Z", "level": "INFO", "service": "auth", "msg": "POST /api/cart 201", "user": "u181"}
+{"ts": "2026-12-01T10:07:55.132Z", "level": "INFO", "service": "auth", "msg": "POST /api/cart 201", "user": "u182"}
+{"ts": "2026-12-01T10:07:55.267Z", "level": "DEBUG", "service": "auth", "msg": "User u106 logged in", "user": "u183"}
+{"ts": "2026-12-01T10:07:57.633Z", "level": "DEBUG", "service": "auth", "msg": "POST /api/cart 201", "user": "u184"}
+{"ts": "2026-12-01T10:07:59.835Z", "level": "DEBUG", "service": "auth", "msg": "POST /api/cart 201", "user": "u185"}
+{"ts": "2026-12-01T10:08:00.734Z", "level": "DEBUG", "service": "auth", "msg": "POST /api/cart 201", "user": "u186"}
+{"ts": "2026-12-01T10:08:03.285Z", "level": "INFO", "service": "auth", "msg": "GET /api/items/671 200", "user": "u187"}
+{"ts": "2026-12-01T10:08:05.661Z", "level": "ERROR", "service": "auth", "msg": "Upstream 503 from inventory-svc", "user": "u188"}
+{"ts": "2026-12-01T10:08:09.921Z", "level": "INFO", "service": "auth", "msg": "POST /api/cart 201", "user": "u189"}
+{"ts": "2026-12-01T10:08:12.295Z", "level": "INFO", "service": "auth", "msg": "Cache miss key=item:411", "user": "u190"}
+{"ts": "2026-12-01T10:08:16.267Z", "level": "DEBUG", "service": "auth", "msg": "GET /api/items/768 200", "user": "u191"}
+{"ts": "2026-12-01T10:08:17.553Z", "level": "ERROR", "service": "auth", "msg": "Upstream 503 from inventory-svc", "user": "u192"}
+{"ts": "2026-12-01T10:08:22.084Z", "level": "WARN", "service": "auth", "msg": "User u361 logged in", "user": "u193"}
+{"ts": "2026-12-01T10:08:25.268Z", "level": "ERROR", "service": "auth", "msg": "Charge failed req=d09f3dc9 code=266", "user": "u194"}
+{"ts": "2026-12-01T10:08:29.516Z", "level": "DEBUG", "service": "auth", "msg": "POST /api/cart 201", "user": "u195"}
+{"ts": "2026-12-01T10:08:30.327Z", "level": "DEBUG", "service": "auth", "msg": "GET /api/items/221 200", "user": "u196"}
+{"ts": "2026-12-01T10:08:34.269Z", "level": "WARN", "service": "auth", "msg": "GET /api/items/747 200", "user": "u197"}
+{"ts": "2026-12-01T10:08:37.180Z", "level": "ERROR", "service": "auth", "msg": "Charge failed req=22f9fe4e code=980", "user": "u198"}
+{"ts": "2026-12-01T10:08:38.263Z", "level": "WARN", "service": "auth", "msg": "User u859 logged in", "user": "u199"}
+{not json
